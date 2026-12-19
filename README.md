@@ -92,9 +92,8 @@ Solo dev • Founder • 31+ years in IT • Privacy advocate • Homelab & Clou
 | [punctuationwizard.app](https://punctuationwizard.app) | PunctuationWizard — browser-local punctuation & typography tools |
 | [uploadwizard.app](https://uploadwizard.app) | UploadWizard — white-label client file uploads |
 | [ipcow.com](https://ipcow.com) | Free IP, DNS & email diagnostics — since 2005 |
-| [de-google.us](https://de-google.us) | Plain-English guide to limiting Big Tech |
 | [tomatick.us](https://tomatick.us) | Tomatick — menu-bar/system-tray pomodoro (macOS, Windows, Linux) |
-| [fixdns.net](https://fixdns.net) / [brokedns.com](https://brokedns.com) | DNS repair / migration consulting |
+| [fixdns.net](https://fixdns.net) | DNS repair / migration consulting |
 
 **Family, hobby & client sites**
 
