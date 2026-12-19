@@ -102,7 +102,6 @@ Solo dev • Founder • 31+ years in IT • Privacy advocate • Homelab & Clou
 | [ferber.me](https://ferber.me) | Family history site |
 | [kj4dia.me](https://kj4dia.me) | Amateur radio — KJ4DIA |
 | [grandfathershoney.com](https://grandfathershoney.com) | Beekeeping heritage |
-| [elsanjose.com](https://elsanjose.com) | El San Jose Mexican Restaurant, Lake City SC |
 | [bethhudsonink.com](https://bethhudsonink.com) | Beth Hudson Ink — editing services |
 | [penpaigebooks.com](https://penpaigebooks.com) | Penelope Paige — author links page |
 
