@@ -92,7 +92,7 @@ Solo dev • Founder • 31+ years in IT • Privacy advocate • Homelab & Clou
 | [punctuationwizard.app](https://punctuationwizard.app) | PunctuationWizard — browser-local punctuation & typography tools |
 | [uploadwizard.app](https://uploadwizard.app) | UploadWizard — white-label client file uploads |
 | [ipcow.com](https://ipcow.com) | Free IP, DNS & email diagnostics — since 2005 |
-| [tomatick.us](https://tomatick.us) | Tomatick — menu-bar/system-tray pomodoro (macOS, Windows, Linux) |
+| [michalaferber.github.io/tomatick2](https://michalaferber.github.io/tomatick2/) | Tomatick — menu-bar/system-tray pomodoro (macOS, Windows, Linux) |
 | [fixdns.net](https://fixdns.net) | DNS repair / migration consulting |
 
 **Family, hobby & client sites**
@@ -102,7 +102,6 @@ Solo dev • Founder • 31+ years in IT • Privacy advocate • Homelab & Clou
 | [ferber.me](https://ferber.me) | Family history site |
 | [kj4dia.me](https://kj4dia.me) | Amateur radio — KJ4DIA |
 | [grandfathershoney.com](https://grandfathershoney.com) | Beekeeping heritage |
-| [elsanjose.com](https://elsanjose.com) | El San Jose Mexican Restaurant, Lake City SC |
 | [bethhudsonink.com](https://bethhudsonink.com) | Beth Hudson Ink — editing services |
 | [penpaigebooks.com](https://penpaigebooks.com) | Penelope Paige — author links page |
 
